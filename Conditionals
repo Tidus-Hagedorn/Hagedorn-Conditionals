@@ -1,0 +1,132 @@
+#practice 1
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter an integer: ");
+        int number = int.Parse(Console.ReadLine());
+
+        if (number % 2 == 0)
+        {
+            Console.WriteLine($"The number {number} is even.");
+        }
+    }
+}
+
+#practice 2
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter a number: ");
+        double number = double.Parse(Console.ReadLine());
+
+        if (number >= 0)
+        {
+            Console.WriteLine($"The number {number} is positive.");
+        }
+        else
+        {
+            Console.WriteLine($"The number {number} is negative.");
+        }
+    }
+}
+
+#practice 3
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter age: ");
+        int age = int.Parse(Console.ReadLine());
+
+        Console.Write("Enter monthly income (PHP): ");
+        decimal income = decimal.Parse(Console.ReadLine());
+
+        if (age >= 25 && age <= 35 && income > 50000)
+        {
+            Console.WriteLine("Category: Young Professional");
+        }
+        else if (age >= 36 && age <= 55 && income > 50000)
+        {
+            Console.WriteLine("Category: Middle-aged Professional");
+        }
+        else if (age >= 56 && income < 30000)
+        {
+            Console.WriteLine("Category: Senior Citizen");
+        }
+        else
+        {
+            Console.WriteLine("Category: Others");
+        }
+    }
+}
+
+#practice 4
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter exam score: ");
+        int score = int.Parse(Console.ReadLine());
+
+        string result = (score >= 50) ? "Passed" : "Failed";
+        Console.WriteLine(result);
+    }
+}
+
+#Practice 5
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.WriteLine("Choose an option:");
+        Console.WriteLine("A - Compute Area");
+        Console.WriteLine("P - Compute Perimeter (Circumference)");
+        Console.WriteLine("X - Exit");
+        Console.Write("Your choice: ");
+
+        char choice = char.ToUpper(Console.ReadKey().KeyChar);
+        Console.WriteLine();
+
+        switch (choice)
+        {
+            case 'A':
+                Console.Write("Enter radius: ");
+                double rA = double.Parse(Console.ReadLine());
+                double area = Math.PI * rA * rA;
+                Console.WriteLine($"Area = {area}");
+                break;
+
+            case 'P':
+                Console.Write("Enter radius: ");
+                double rP = double.Parse(Console.ReadLine());
+                double perimeter = 2 * Math.PI * rP;
+                Console.WriteLine($"Perimeter = {perimeter}");
+                break;
+
+            case 'X':
+                Console.WriteLine("Exiting…");
+                break;
+
+            default:
+                Console.WriteLine("Invalid option.");
+                break;
+        }
+    }
+}
